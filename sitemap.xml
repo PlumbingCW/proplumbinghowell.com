@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://proplumbinghowell.com/about/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/basement-waterproofing/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/basement-waterproofing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sump-2-a2ec3f9c55.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/blog/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/boiler-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/burst-pipe-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/commercial-plumbing/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/condensing-vs-non-condensing-tankless-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/boiler-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/boiler-x1-2f102c63b4.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/burst-1-75b8facddb.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/backflow-1-d183eb8d0b.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/condensing-vs-non-condensing-tankless-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/contact/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/copper-to-pex-repipe-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/cracked-boiler-repair-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/diy-leak-detection-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/drain-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/faucet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/garbage-disposal-installation-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/garbage-disposal-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/hot-water-heater-repair-cost-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/hydro-jetting/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/copper-to-pex-repipe-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/cracked-boiler-repair-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/boiler-2-83b0a5cbb1.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/diy-leak-detection-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/faucet-1-8f349350a7.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/garbage-disposal-installation-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/disposal-1-adaaebfac3.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/hot-water-heater-repair-cost-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-3-cd4f93cb9c.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/leak-detection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-adelphia-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-ardena-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-freewood-acres-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-lakewood-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-oak-glen-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumber-ramtown-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumbing-a-double-sink-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/plumbing-installation/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-adelphia-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-ardena-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-freewood-acres-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/septic-x3-87151062da.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-lakewood-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-3-cd4f93cb9c.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-oak-glen-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumber-ramtown-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumbing-a-double-sink-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/shower-1-47b3f40a05.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/privacy/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/repiping/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/replace-water-heater-heating-element-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/rid-x-toilet-clog-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/replace-water-heater-heating-element-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/rid-x-toilet-clog-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/toilet-1-00ecb4ba67.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/service-area/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://proplumbinghowell.com/services/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/sewer-inspection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/sewer-line-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/sewer-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/sump-pump/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/tankless-water-heater-flush-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/tankless-water-heater/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/drain-x3-79e4224016.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/sump-pump/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/tankless-water-heater-flush-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://proplumbinghowell.com/terms/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/toilet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/toilet-tank-installation-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/water-filtration-system-parts-howell-nj/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/water-heater-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/water-heater-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/water-heater-replacement/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbinghowell.com/water-service-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbinghowell.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/toilet-tank-installation-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/water-filtration-system-parts-howell-nj/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/filter-1-d20f85264b.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbinghowell.com/water-service-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image><image:image><image:loc>https://proplumbinghowell.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
 </urlset>
